@@ -97,7 +97,7 @@ netstat -lptn | grep 1230
 ```
 ### 4. Send transaction workloads to conduct pressure testing.
 The program for clients to send transactions is available at:
-https://anonymous.4open.science/r/sdk-go-client/README.md
+https://anonymous.4open.science/r/sdk-go-client-A4C7/
 
 **Note**
 During the test, you can monitor the real-time status of ChainMaker by running the following command to track the TPS (Transactions Per Second):
