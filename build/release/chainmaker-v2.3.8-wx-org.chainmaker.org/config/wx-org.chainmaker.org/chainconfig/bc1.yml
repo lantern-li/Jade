@@ -133,18 +133,18 @@ scheduler:
   # Enable the evidence scheduler or not.
   enable_evidence: false
   # Process type:
-  # 0: - use non-deterministic concurrency control
-  # 1: - use deterministic concurrency control
+  # 0: EXECUTE_ON_PROPOSE - 非确定性调度（在提案时执行，使用随机算法生成DAG）
+  # 1: EXECUTE_AFTER_PROPOSE - 确定性调度（共识后并行执行，使用确定性算法）
   process_type: 1
-  # 0: OCC (non-deterministic CC)
-  # 1: SERIAL (deterministic CC)
-  # 3: PDCC (deterministic CC)
-  # 6: ARIA (deterministic CC)
-  algorithm_type: 3
-  # batch size used for PDCC/Aria
+  # 0: RANDOM - 非确定性随机并行执行
+  # 1: SERIAL - 串行确定性执行
+  # 6: ARIA
+  # 7: SDCC
+  # 8: SdccDemoo
+  algorithm_type: 7
   batch_size: 160
   enable_scheduler_verify: false
-  disable_re_validation_for_pdcc: false
+  disable_final_validation_for_sdcc: false
   disable_re_ordering_for_aria: false
 
 # Consensus settings
